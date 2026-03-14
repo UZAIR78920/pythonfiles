@@ -1,0 +1,6 @@
+x=2
+y=3
+sum=x+y
+avg=sum/2
+print(sum)
+print(avg)
